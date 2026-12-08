@@ -219,17 +219,11 @@ Screenshot 11 – Access Denied Verification
 
 <img width="1043" height="437" alt="image" src="https://github.com/user-attachments/assets/e8ec6ea8-4120-484a-84e4-8d8ea1e0f385" />
 
-ART G – PERMISSION VERIFICATION TABLE
-Parameter	Configuration
-IAM Group	cloudSecurity_2026
-IAM User	student-01
-Attached Policy	AmazonS3ReadOnlyAccess
-Policy Attachment	Through IAM Group
-Console Access	Enabled
-S3 Read Access	Allowed
-S3 Upload Access	Denied
-S3 Delete Access	Denied
-RESULT
+## PART G – PERMISSION VERIFICATION TABLE
+
+<img width="462" height="413" alt="image" src="https://github.com/user-attachments/assets/e6312b18-b11a-400a-aa66-31d054e2f278" />
+
+## RESULT
 Thus, Identity and Access Management (IAM) was implemented in AWS by creating an IAM group, assigning the AmazonS3ReadOnlyAccess policy, creating an IAM user, enabling console access, and adding the user to the group.
 
 The user's permissions were checked through the IAM Permissions page. The experiment demonstrates how AWS IAM provides user management, group-based permissions, and read-only access control for Amazon S3.
