@@ -24,52 +24,50 @@ To create and configure IAM users and groups in AWS, assign permissions using IA
 
 5.Select IAM (Identity and Access Management).
 
-Screenshot 1 – AWS IAM Dashboard
+### Screenshot 1 – AWS IAM Dashboard
 
 <img width="1700" height="862" alt="image" src="https://github.com/user-attachments/assets/0303a8be-1644-4636-8e2b-7ce1f5712084" />
 
 
 ## PART B – CREATE AN IAM GROUP
 ### Step 2: Create an IAM Group
-In the IAM dashboard, select User groups from the left menu.
+1.In the IAM dashboard, select User groups from the left menu.
 
-Click Create group.
+2.Click Create group.
 
-Enter the group name:
+3.Enter the group name:cloudSecurity_2026
 
-cloudSecurity_2026
+4.Do not add users at this stage.
 
-Do not add users at this stage.
+5.Click Create group.
 
-Click Create group.
+6.The IAM group cloudSecurity_2026 is created.
 
-The IAM group cloudSecurity_2026 is created.
-
-Screenshot 2 – IAM Group Creation
+### Screenshot 2 – IAM Group Creation
 
 <img width="1682" height="830" alt="image" src="https://github.com/user-attachments/assets/90c674f1-274f-46cf-9546-3e5f5f742d24" />
 
 ## Step 3: Attach an IAM Policy to the Group
 
-Open the cloudSecurity_2026 group.
+1.Open the cloudSecurity_2026 group.
 
-Select the Permissions tab.
+2.Select the Permissions tab.
 
-Click Add permissions.
+3.Click Add permissions.
 
-Select Attach policies directly.
+4.Select Attach policies directly.
 
-Search for:
+5.Search for:
 
 AmazonS3ReadOnlyAccess
 
-Select the checkbox next to the policy.
+5.Select the checkbox next to the policy.
 
-Click Next and then Add permissions.
+6.Click Next and then Add permissions.
 
-The group is now assigned read-only access to Amazon S3.
+7.The group is now assigned read-only access to Amazon S3.
 
-Screenshot 3 – Attached IAM Policy
+### Screenshot 3 – Attached IAM Policy
 
 <img width="1612" height="700" alt="image" src="https://github.com/user-attachments/assets/9fe604b7-d5bf-4dcb-a205-4e254d256dd8" />
 
