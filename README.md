@@ -5,20 +5,24 @@
 To create and configure IAM users and groups in AWS, assign permissions using IAM policies, enable console access, and verify role-based access to Amazon S3.
  
 ## REQUIREMENTS
-AWS Account
+1.AWS Account
 
-Internet Connection
+2.Internet Connection
 
-Web Browser
+3.Web Browser
 
-Amazon S3 Bucket
+4.Amazon S3 Bucket
 ## PART A – ACCESS AWS IAM
 ### Step 1: Login to AWS Management Console
-Open a web browser.
-Go to the AWS Management Console.
-Sign in using your AWS account credentials.
-Search for IAM using the AWS search bar.
-Select IAM (Identity and Access Management).
+1.Open a web browser.
+
+2.Go to the AWS Management Console.
+
+3.Sign in using your AWS account credentials.
+
+4.Search for IAM using the AWS search bar.
+
+5.Select IAM (Identity and Access Management).
 
 Screenshot 1 – AWS IAM Dashboard
 
